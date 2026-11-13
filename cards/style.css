@@ -822,3 +822,23 @@ li {
 .cardEighteen:hover .contentEighteen {
   opacity: 1;
 }
+
+/* -------------------------------------------- */
+/*                 CARD NINETEEN                */
+/* -------------------------------------------- */
+.cardNineteen {
+  transition: 1s;
+}
+.contentNineteen {
+  background: #ccc;
+  padding: 0;
+  bottom: -18%;
+  transition: 1s;
+}
+.cardNineteen:hover img {
+  height: 85%;
+}
+
+.cardNineteen:hover .contentNineteen {
+  bottom: 0;
+}
