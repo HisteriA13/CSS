@@ -12,7 +12,7 @@
     <link rel="stylesheet" href="./src/output.css">
 </head>
 
-<body class="bg-gray-100 p-8">
+<body class="bg-mauve-500 p-8">
 
     <img src="../$logo/logo.svg" alt="logo" id="logo">
 
@@ -23,12 +23,14 @@
         <div class="grid grid-cols-1 gap-8 md:grid-cols-3 max-w-6xl mx-auto mt-16">
 
             <!-- card 1 -->
-            <div class="bg-gray-100 ring-1 ring-gray-300 rounded-xl p-8 grid grid-rows[1fr_auto] gap-6">
+            <div class="bg-gray-100 ring-1 ring-gray-300 rounded-xl p-8 grid grid-rows-[1fr_auto] gap-6">
                 <!-- card 1 container -->
-                <div>
-                    <h2>Listener</h2>
-                    <p>$0<span>/month</span></p>
-                    <p>Start exploring millions of songs with basic features and ads.</p>
+                <div class="grid grid-rows-[auto_auto_auto_1fr] gap-y-2">
+                    <h2 class="text-lg font-semibold text-indigo-600">Listener</h2>
+                    <p class="text-4xl font-bold text-gray-900">$0<span
+                            class="text-base font-medium text-gray-500">/month</spa>
+                    </p>
+                    <p class="text-gray-600">Start exploring millions of songs with basic features and ads.</p>
                     <ul>
                         <li><span aria-hidden>&#10003;</span>Ad-supported streaming</li>
                         <li><span aria-hidden>&#10003;</span>Curated playlists</li>
@@ -46,10 +48,11 @@
                     Most Popular
                 </div>
                 <!-- card 2 container -->
-                <div>
-                    <h2>Premium</h2>
-                    <p>$9.99<span>/month</span></p>
-                    <p>Enjoy the full music experience with unlimited access and downloads.</p>
+                <div class="grid grid-rows-[auto_auto_auto_1fr] gap-y-2">
+                    <h2 class="text-lg font-semibold text-fuchsia-200">Premium</h2>
+                    <p class="text-4xl font-bold text-white">$9.99<span
+                            class="text-base font-medium text-fuchsia-300">/month</span></p>
+                    <p class="text-gray-300">Enjoy the full music experience with unlimited access and downloads.</p>
                     <ul>
                         <li><span aria-hidden>&#10003;</span>Ad-free listening</li>
                         <li><span aria-hidden>&#10003;</span>Offline playback</li>
@@ -60,12 +63,13 @@
             </div>
 
             <!-- card 3 -->
-            <div class="bg-gray-100 ring-1 ring-gray-300 rounded-xl p-8 grid grid-rows[1fr_auto] gap-6">
+            <div class="bg-gray-100 ring-1 ring-gray-300 rounded-xl p-8 grid grid-rows-[1fr_auto] gap-6">
                 <!-- card 3 container -->
-                <div>
-                    <h2>Family</h2>
-                    <p>$14.99<span>/month</span></p>
-                    <p>Enjoy all of the features with a plan for up to 6 family members.</p>
+                <div class="grid grid-rows-[auto_auto_auto_1fr] gap-y-2">
+                    <h2 class="text-lg font-semibold text-indigo-600">Family</h2>
+                    <p class="text-4xl font-bold text-gray-900">$14.99<span
+                            class="text-base font-medium text-gray-500">/month</span></p>
+                    <p class="text-gray-600">Enjoy all of the features with a plan for up to 6 family members.</p>
                     <ul>
                         <li><span aria-hidden>&#10003;</span>All Premium features</li>
                         <li><span aria-hidden>&#10003;</span>Up to 6 accounts</li>
@@ -79,14 +83,16 @@
 
         <!-- discover music -->
         <div
-            class="bg-fuchsia-600 text-white mt-10 p-4 mx-auto rounded-md md:w-1/2 flex flex-col lg:flex-row justify-around items-center">
+            class="bg-purple-600 text-white mt-10 p-4 mx-auto rounded-md md:w-1/2 flex flex-col lg:flex-row justify-around items-center">
             <div>
-                <h1>Discover New Music</h1>
+                <h1 class="font-bold text-4xl mb-4">Discover New Music</h1>
                 <p>Stream your favorite tracks and discover new artists.</p>
             </div>
-            <div>
-                <a href="">Learn more</a>
-                <a href="">Start listening</a>
+            <div class="flex gap-2 mt-5">
+                <a href="" class="font-semibold rounded px-4 py-2 bg-white hover:bg-gray-200 text-indigo-600">Learn
+                    more</a>
+                <a href="" class="font-semibold rounded  px-4 py-2 bg-pink-500 hover:bg-pink-600 text-white">Start
+                    listening</a>
             </div>
         </div>
     </main>
