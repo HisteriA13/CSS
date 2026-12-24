@@ -426,13 +426,13 @@ h1 {
   background: var(--white-onyx);
 }
 
-.wave {
+.random-6 .wave {
   position: relative;
   padding: 100px 0;
   background-color: var(--marina);
 }
 
-.wave:before {
+.random-6 .wave::before {
   content: "";
   position: absolute;
   width: 100%;
@@ -440,7 +440,6 @@ h1 {
   background: url("https://raw.githack.com/SochavaAG/example-mycode/master/pens/animation-wave-shadow/images/wave.svg")
     repeat-x scroll 0 0;
   background-size: 1600px 160px;
-  -webkit-filter: drop-shadow(5px -10px 3px rgba(0, 0, 0, 0.2));
   filter: drop-shadow(5px -10px 3px rgba(0, 0, 0, 0.2));
   animation: wave 20s linear infinite;
 }
