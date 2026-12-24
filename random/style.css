@@ -1,0 +1,75 @@
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  position: relative;
+  min-height: 100dvh;
+  padding: 70px 10px 30px 10px;
+}
+
+#logo {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 10%;
+  min-width: 60px;
+  filter: brightness(0) saturate(100%) invert(70%) sepia(12%) saturate(1035%)
+    hue-rotate(315deg) brightness(106%) contrast(78%);
+}
+
+section {
+  position: relative;
+  height: 50dvh;
+  margin-bottom: 20px;
+}
+
+/* -------------------------------------------- */
+/*                      ONE                     */
+/* -------------------------------------------- */
+.one {
+  background: teal;
+}
+
+.one .target {
+  height: 80%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.one .ring {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  aspect-ratio: 1/1;
+  border-radius: 50%;
+}
+
+.one .ring1 {
+  width: 200px;
+  background: #000;
+}
+.one .ring2 {
+  width: 150px;
+  background: blue;
+}
+.one .ring3 {
+  width: 100px;
+  background: red;
+}
+.one .ring4 {
+  width: 50px;
+  background: yellow;
+}
+
+/* -------------------------------------------- */
+/*                      TWO                     */
+/* -------------------------------------------- */
+.two {
+  background: crimson;
+}
