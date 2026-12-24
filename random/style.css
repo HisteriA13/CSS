@@ -1,12 +1,4 @@
-:root {
-  --anise-flower: #f4e3b5;
-  --princess-blue: #00539c;
-  --waterfall: #3ab0a2;
-  --langoustino: #ca6c56;
-  --chilli-pepper: #9b1b30;
-  --rosy-future: #f37e9b;
-  --dragon-fire: #fd652d;
-}
+@import url("../colors.css");
 
 *,
 *::before,
@@ -40,6 +32,12 @@ section {
 
 h1 {
   font-family: monospace, serif;
+}
+
+.flex {
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
 
 /* -------------------------------------------- */
@@ -302,7 +300,8 @@ h1 {
 
 .random-3 .search {
   display: block;
-  width: 400px;
+  width: 100%;
+  max-width: 400px;
   line-height: 24px;
   margin: 0 auto;
   padding: 10px 30px;
@@ -379,4 +378,43 @@ h1 {
   font-weight: bold;
   color: #fff;
   line-height: 20px;
+}
+
+/* -------------------------------------------- */
+/*                      5.                      */
+/* -------------------------------------------- */
+.random-5 {
+  background: var(--mint);
+}
+
+.random-5 ul {
+  width: 250px;
+  height: 250px;
+  margin: auto;
+  background: var(--egret);
+  filter: blur(10px) contrast(15);
+  list-style: none;
+}
+
+.random-5 li {
+  width: 50px;
+  height: 50px;
+  background: #000;
+  border-radius: 50% 43% 45% 50%;
+  animation: 5s rotate infinite alternate-reverse;
+}
+
+@keyframes rotate {
+  to {
+    transform: rotate(1turn) translate(50px);
+  }
+}
+
+.random-5 li:nth-child(even) {
+  animation: 2s rotate infinite alternate-reverse;
+}
+
+.random-5 li:nth-child(3) {
+  animation-duration: 5;
+  animation-delay: -1.5s;
 }
