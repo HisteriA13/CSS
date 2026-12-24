@@ -9,3 +9,9 @@ Mini random things
 ## 2. Cat
 
 - freeCodeCamp workshop
+
+## 3. Google clone
+
+## 4. Game Settings
+
+- Custom checkbox
