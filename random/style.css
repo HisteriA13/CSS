@@ -2,6 +2,10 @@
   --anise-flower: #f4e3b5;
   --princess-blue: #00539c;
   --waterfall: #3ab0a2;
+  --langoustino: #ca6c56;
+  --chilli-pepper: #9b1b30;
+  --rosy-future: #f37e9b;
+  --dragon-fire: #fd652d;
 }
 
 *,
@@ -41,18 +45,18 @@ h1 {
 /* -------------------------------------------- */
 /*                      1.                      */
 /* -------------------------------------------- */
-.one {
+.random-1 {
   background: var(--anise-flower);
 }
 
-.one .target {
+.random-1 .target {
   height: 80%;
   display: flex;
   justify-content: center;
   align-items: center;
 }
 
-.one .ring {
+.random-1 .ring {
   display: flex;
   justify-content: center;
   align-items: center;
@@ -60,19 +64,19 @@ h1 {
   border-radius: 50%;
 }
 
-.one .ring1 {
+.random-1 .ring1 {
   width: 200px;
   background: #000;
 }
-.one .ring2 {
+.random-1 .ring2 {
   width: 150px;
   background: blue;
 }
-.one .ring3 {
+.random-1 .ring3 {
   width: 100px;
   background: red;
 }
-.one .ring4 {
+.random-1 .ring4 {
   width: 50px;
   background: yellow;
 }
@@ -80,7 +84,7 @@ h1 {
 /* -------------------------------------------- */
 /*                      2.                      */
 /* -------------------------------------------- */
-.two {
+.random-2 {
   background: var(--princess-blue);
 }
 
@@ -286,3 +290,46 @@ h1 {
 /* -------------------------------------------- */
 /*                      3.                      */
 /* -------------------------------------------- */
+.random-3 {
+  background: var(--dragon-fire);
+}
+
+.random-3 .logo {
+  display: block;
+  width: 300px;
+  margin: 0 auto 20px auto;
+}
+
+.random-3 .search {
+  display: block;
+  width: 400px;
+  line-height: 24px;
+  margin: 0 auto;
+  padding: 10px 30px;
+  border: 1px solid #dfe1e5;
+  border-radius: 25px;
+}
+
+.random-3 .flex {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+
+.random-3 .btn {
+  margin-top: 30px;
+  background: #dfe1e5;
+  padding: 8px 16px;
+  font-size: 0.9rem;
+  border-radius: 5px;
+  border: none;
+  cursor: pointer;
+}
+
+/* -------------------------------------------- */
+/*                      4.                      */
+/* -------------------------------------------- */
+.random-4 {
+  background: var(--chilli-pepper);
+}
