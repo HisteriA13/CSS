@@ -487,3 +487,28 @@ h1 {
 .random-8 {
   background: var(--desert-flower);
 }
+
+.random-8 .sprite {
+  width: calc(832px / 6);
+  height: 139px;
+  background: url("img/sprite.png");
+  margin: auto;
+  animation: run 1s steps(6) infinite;
+}
+
+@keyframes run {
+  from {
+    background-position: 0;
+  }
+
+  to {
+    background-position: -832px;
+  }
+}
+
+/* -------------------------------------------- */
+/*                      9.                      */
+/* -------------------------------------------- */
+.random-9 {
+  background: var(--kashmir);
+}
