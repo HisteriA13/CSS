@@ -32,6 +32,7 @@ section {
 
 h1 {
   font-family: monospace, serif;
+  margin-bottom: 2rem;
 }
 
 .flex {
@@ -48,7 +49,6 @@ h1 {
 }
 
 .random-1 .target {
-  height: 80%;
   display: flex;
   justify-content: center;
   align-items: center;
@@ -335,7 +335,7 @@ h1 {
 
 .random-4 .settings-card {
   max-width: 250px;
-  margin: 20px auto auto auto;
+  margin: 0 auto;
   padding: 20px;
   text-align: left;
   border-radius: 10px;
@@ -448,4 +448,42 @@ h1 {
   100% {
     background-position-x: -1600px;
   }
+}
+
+/* -------------------------------------------- */
+/*                      7.                      */
+/* -------------------------------------------- */
+.random-7 {
+  background: var(--misted-marigold);
+}
+
+.random-7 .card {
+  width: calc(200px * 2 / 3);
+  height: 200px;
+  display: grid;
+  font-size: 1.25em;
+  padding: 0.5em;
+  border: 1px solid #000;
+  border-radius: 5px;
+}
+
+.random-7 .center {
+  font-size: 3em;
+}
+
+.random-7 .bottom {
+  transform: rotate(180deg);
+}
+
+.random-7 .top > div:last-child,
+.random-7 .bottom > div:last-child {
+  padding-left: -2px;
+  font-size: 1.3em;
+}
+
+/* -------------------------------------------- */
+/*                      8.                      */
+/* -------------------------------------------- */
+.random-8 {
+  background: var(--desert-flower);
 }
